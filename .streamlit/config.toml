@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+primaryColor = "#3974c6"
+backgroundColor = "#0d1523"
+secondaryBackgroundColor = "#192638"
+textColor = "#e6edf7"
+borderColor = "#34455c"
+font = "sans-serif"
+baseRadius = "8px"
+buttonRadius = "8px"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"

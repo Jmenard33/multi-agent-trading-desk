@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "holding_horizon": "À définir",
+  "max_open_positions": null,
+  "max_candidates_per_mandate": 2,
+  "profit_taking_rules": "À définir ; aucune clôture automatique.",
+  "strategy_bias": "À définir",
+  "sector_diversification_rule": "Respecter les contrôles de diversification."
+}
